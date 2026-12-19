@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+tensorflow-cpu==2.21.0
+keras==3.15.1
+numpy
+pillow
+python-multipart
+opencv-python-headless
